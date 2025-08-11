@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body,html{
+    height: 100vh;
+    width: 100%;
+    text-align: center;
+    font-family: 'Poppins';
+
+}
+
+#countLabel{
+    display: block;
+    text-align: center;
+    font-size: 10em;
+    
+}
+
+.buttons{
+    margin: 10px;
+    font-size: 1.5em;
+    padding: 10px 20px;
+    color: white;
+    background-color: #c54c82;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    /* Smooth transition for background and transform */
+     transition: background-color 0.3s ease, transform 0.2s ease;}
+   
+
+/* Hover effect */
+.buttons:hover {
+    background-color: #a93d6d; /* slightly darker */
+    transform: scale(1.05); /* small zoom */
+}
+
+/* Click/active effect */
+.buttons:active {
+    transform: scale(0.95); /* pressed down look */
+    background-color: #922f5b; /* even darker */
+}
+  
